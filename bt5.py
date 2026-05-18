@@ -1,0 +1,18 @@
+patient_code = input("Mời nhập mã bệnh nhân: ")
+patient_name = input("Mời nhập tên bệnh nhân: ")
+heart_rate = int(input("Mời nhập nhịp tim: "))
+body_temperature = float(input("Mời nhập nhiệt độ thân thể"))
+weight = float(input("Mời nhập cân nặng"))
+
+
+print("-- Phiếu khám điện tử --")
+print("Mã bệnh nhân: ", patient_code)
+print("=> Kiểu dữ liệu hệ thống ghi nhận: ", type(patient_code))
+print("Tên bệnh nhân: ", patient_name)
+print("=> Kiểu dữ liệu hệ thống ghi nhận: ", type(patient_name))
+print("Nhịp tim:", heart_rate, "nhịp/phút")
+print("=> Kiểu dữ liệu hệ thống ghi nhận: ", type(heart_rate))
+print("Nhiệt độ thân thể: ", body_temperature, "độ C")
+print("=> Kiểu dữ liệu hệ thống ghi nhận: ", type(body_temperature))
+print("Cân nặng: ", weight, "Kg")
+print("=> Kiểu dữ liệu hệ thống ghi nhận: ", type(weight))
